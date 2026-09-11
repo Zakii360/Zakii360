@@ -37,24 +37,22 @@
   </a>
 </p>
 
-
-
-
 ---
 
 ## about me
 
-☕ currently building **360**  
+☕ currently building **360**
 a search engine focused on making browsing better.
 
 🚧 currently learning:
-- weave.web
-- JavaScript
-- CSS
+
+* weave.web
+* JavaScript
+* CSS
 
 🏢 not available for hire
 
-📫 contact:  
+📫 contact:
 [`zakii@360-search.com`](mailto:zakii@360-search.com)
 
 (please don't though.)
@@ -77,7 +75,7 @@ Weave.web  ████░░░░░░░░░░░ loading...
 
 🏷️ Turned my team's website into a working desktop app using Electron
 
-🏷️ Built a fully working search engine with my friend in about a week  
+🏷️ Built a fully working search engine with my friend in about a week
 (check commit history if you enjoy software evolving at concerning speed Ig)
 
 🏷️ Got GitHub achievements because apparently coding has unlockables now
@@ -89,13 +87,14 @@ Weave.web  ████░░░░░░░░░░░ loading...
 <p align="center">
   <img
     height="170"
-    src="https://github-readme-stats.vercel.app/api?username=zakii360how_icons=trueide_border=trueg_color="#00000000"
+    src="https://github-readme-stats.vercel.app/api?username=zakii360&show_icons=true&hide_border=true&bg_color=%2300000000"
   />
 
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=zakii360ayout=compactide_border=trueg_color="#00000000"
-  />
+<img
+ height="170"
+ src="https://github-readme-stats.vercel.app/api/top-langs/?username=zakii360&layout=compact&hide_border=true&bg_color=%2300000000"
+/>
+
 </p>
 
 ---
@@ -117,10 +116,11 @@ Business inquiries are still welcome.
 HTML is my strongest.
 
 Currently learning:
-- weave.web
-- JavaScript
-- CSS
-- Python
+
+* weave.web
+* JavaScript
+* CSS
+* Python
 
 </details>
 
@@ -145,7 +145,9 @@ If accepted, credit is given.
 </details>
 
 ---
+
 ## I mostly know/work with these (programming) languages
+
 <div align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,tailwind,graphql,mongodb,postgres,mysql,sqlite,firebase,vercel,cloudflare,aws,docker,linux,ubuntu,debian,bash,git,github,vscode,figma,python,npm,githubactions&perline=10" />
 
@@ -155,13 +157,13 @@ If accepted, credit is given.
 
 ## quick links
 
-🌐 **360**  
+🌐 **360**
 https://www.360-search.com
 
-🛠️ **Source Code**  
+🛠️ **Source Code**
 https://github.com/360DigitalCo/360
 
-🧠 **Developer Profile**  
+🧠 **Developer Profile**
 https://g.dev/webpprentice
 
 ---
@@ -180,5 +182,4 @@ made with HTML and food
 
 <div class="badge-base LI-profile-badge" data-locale="en_US" data-size="medium" data-theme="dark" data-type="VERTICAL" data-vanity="z-p-8986623a4" data-version="v1"><a class="badge-base__link LI-simple-link" href="https://www.linkedin.com/in/z-p-8986623a4?trk=profile-badge">Zakii360</a></div>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=30&lines=Bye+Bye+....+Bye?+GET+OU-+vkehbvjhdbvjhdf)](https://git.io/typing-svg)
-              <img src="https://github.com/user-attachments/assets/a3187553-4893-4685-8df2-b3015b74ae25" />
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=30\&lines=Bye+Bye+....+Bye?+GET+OU-+vkehbvjhdbvjhdf)](https://git.io/typing-svg) <img src="https://github.com/user-attachments/assets/a3187553-4893-4685-8df2-b3015b74ae25" />
