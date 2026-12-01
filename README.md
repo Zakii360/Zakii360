@@ -28,10 +28,10 @@
   &nbsp;&nbsp;
 
   <a href="https://linkedin.com/in/Zakii360">
-    <img width="40" src="https://cdn.simpleicons.org/linkedin" alt="LinkedIn">
+    <img width="40" src="https://upload.wikimedia.org/wikipedia/commons/a/aa/LinkedIn_2021.svg " alt="LinkedIn">
   </a>
   &nbsp;&nbsp;
-
+  
   <a href="https://vercel.com/zakii360">
     <img width="40" src="https://cdn.simpleicons.org/vercel" alt="Deploy">
   </a>
